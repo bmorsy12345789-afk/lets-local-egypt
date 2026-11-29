@@ -155,5 +155,69 @@ footer{text-align:center;background:#102a23;color:white;padding:20px}
    Book Your Tour on WhatsApp
 </a>
   
+<script>
+fetch('./site.json')
+  .then(response => {
+    if (!response.ok) throw new Error('Could not load site.json');
+    return response.json();
+  })
+  .then(data => {
+    const logo = document.querySelector('.logo');
+    if (logo && data.siteTitle) logo.textContent = data.siteTitle;
+
+    const hero = document.querySelector('.hero');
+    if (hero) {
+      const heading = hero.querySelector('h1');
+      const paragraphs = hero.querySelectorAll('p');
+
+      if (heading && data.heroTitle) {
+        heading.textContent = data.heroTitle;
+      }
+
+      if (paragraphs.length > 1 && data.heroText) {
+        paragraphs[1].textContent = data.heroText;
+      }
+    }
+
+    const cards = document.querySelectorAll('#tours .card');
+
+    (data.tours || []).forEach((tour, index) => {
+      const card = cards[index];
+      if (!card) return;
+
+      const heading = card.querySelector('h3');
+      const description = card.querySelector('.content p');
+      const image = card.querySelector('img');
+      const content = card.querySelector('.content');
+
+      if (heading && tour.name) heading.textContent = tour.name;
+      if (description && tour.description) {
+        description.textContent = tour.description;
+      }
+
+      if (image && tour.image) {
+        image.src = tour.image;
+        image.alt = tour.name || 'Egypt tour';
+      }
+
+      if (content && (tour.price || tour.duration)) {
+        let details = content.querySelector('.tour-details');
+
+        if (!details) {
+          details = document.createElement('p');
+          details.className = 'tour-details';
+          content.insertBefore(details, content.querySelector('a'));
+        }
+
+        details.textContent = [
+          tour.duration,
+          tour.price ? 'Price: ' + tour.price : ''
+        ].filter(Boolean).join(' | ');
+      }
+    });
+  })
+  .catch(error => console.error('Website content could not be loaded:', error));
+</script>
+
 </body>
 </html>
