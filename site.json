@@ -1,31 +1,24 @@
-
 {
   "siteTitle": "Let's Local Egypt",
   "tagline": "Explore Egypt by Local Eyes",
-  "heroTitle": "Discover Egypt Beyond the Ordinary",
+  "heroTitle": "Discover Egypt with a local guide",
   "heroText": "Explore Egypt with a licensed local guide. Discover ancient wonders, hidden gems, and authentic Egyptian life.",
   "whatsapp": "201102601054",
   "tours": [
     {
       "name": "Giza Pyramids & Grand Egyptian Museum",
       "description": "Discover the Great Pyramids, the Sphinx, and the treasures of ancient Egypt with your private local guide.",
-      "price": "",
-      "duration": "Full day",
-      "image": ""
+      "duration": "Full day"
     },
     {
       "name": "Saqqara, Memphis & Dahshur",
       "description": "Explore the Step Pyramid, ancient Memphis, and the Bent and Red Pyramids.",
-      "price": "",
-      "duration": "Full day",
-      "image": ""
+      "duration": "Full day"
     },
     {
       "name": "Historic Cairo",
       "description": "Discover historic mosques, Coptic landmarks, traditional markets, and local culture.",
-      "price": "",
-      "duration": "Full day",
-      "image": ""
+      "duration": "Full day"
     }
   ]
 }
