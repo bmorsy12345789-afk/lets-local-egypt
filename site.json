@@ -14,12 +14,14 @@
     {
       "name": "Saqqara, Memphis & Dahshur",
       "description": "Explore the Step Pyramid, ancient Memphis, and the Bent and Red Pyramids.",
-      "duration": "Full day"
+      "duration": "Full day",
+      "image": "/uploads/1000112932.jpg"
     },
     {
       "name": "Historic Cairo",
       "description": "Discover historic mosques, Coptic landmarks, traditional markets, and local culture.",
-      "duration": "Full day"
+      "duration": "Full day",
+      "image": "/uploads/1000150754.jpg"
     }
   ]
 }
