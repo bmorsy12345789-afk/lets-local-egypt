@@ -1,0 +1,47 @@
+
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: site
+    label: Website Content
+    type: file
+    path: site.json
+    format: json
+    fields:
+      - name: siteTitle
+        label: Site Name
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: heroTitle
+        label: Main Heading
+        type: string
+      - name: heroText
+        label: Main Description
+        type: text
+      - name: whatsapp
+        label: WhatsApp Number
+        type: string
+      - name: tours
+        label: Tours
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Tour Name
+            type: string
+          - name: description
+            label: Tour Description
+            type: text
+          - name: price
+            label: Price
+            type: string
+          - name: duration
+            label: Duration
+            type: string
+          - name: image
+            label: Tour Image
+            type: image
