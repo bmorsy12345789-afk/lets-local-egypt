@@ -193,13 +193,12 @@ fetch('./site.json')
       if (heading && tour.name) heading.textContent = tour.name;
       if (description && tour.description) {
         description.textContent = tour.description;
-      }
-
-      if (image && tour.image) {
-        image.src = new URL(tour.image.replace(/^\//, ''), window.location.href).href;;
-        image.alt = tour.name || 'Egypt tour';
-      }
-
+      
+if (image && tour.image) {
+  const imagePath = tour.image.replace(/^\//, '');
+  image.src = new URL(imagePath, window.location.href).href + '?v=' + Date.now();
+  image.alt = tour.name || 'Egypt tour';
+}
       if (content && (tour.price || tour.duration)) {
         let details = content.querySelector('.tour-details');
 
