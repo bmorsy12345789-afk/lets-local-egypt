@@ -196,7 +196,7 @@ fetch('./site.json')
       }
 
       if (image && tour.image) {
-        image.src = tour.image;
+        image.src = new URL(tour.image.replace(/^\//, ''), window.location.href).href;;
         image.alt = tour.name || 'Egypt tour';
       }
 
