@@ -155,9 +155,7 @@ footer{text-align:center;background:#102a23;color:white;padding:20px}
    Book Your Tour on WhatsApp
 </a>
   
-<script>
-fetch('./site.json')
-  .then(response => {
+<script>fetch('./site.json?v=' + Date.now(), { cache: 'no-store' }) .then(response => {
     if (!response.ok) throw new Error('Could not load site.json');
     return response.json();
   })
