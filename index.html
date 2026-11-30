@@ -191,7 +191,7 @@ footer{text-align:center;background:#102a23;color:white;padding:20px}
       if (heading && tour.name) heading.textContent = tour.name;
       if (description && tour.description) {
         description.textContent = tour.description;
-      
+      }
 if (image && tour.image) {
   const imagePath = tour.image.replace(/^\//, '');
   image.src = new URL(imagePath, window.location.href).href + '?v=' + Date.now();
